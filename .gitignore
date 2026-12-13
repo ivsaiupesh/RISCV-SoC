@@ -1,0 +1,41 @@
+# Excluded folders & local runner scripts (per request)
+02_RISCV_With_Pipeline/sinc_reconstruction/
+03_RISCV_With_Caches/riscv_256b_cache_8kb_mem/
+03_RISCV_With_Caches/riscv_512b_cache_8kb_mem/
+run_all.ps1
+run_all.sh
+
+# Simulation build directories and waveform dumps
+build/
+**/build/
+*.vcd
+*.vvp
+*.wdb
+sim
+
+# Vivado / OS / Windows temporary files
+.Xil/
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Excluded Cadence PDK / foundry / scripts / logs / checkpoints (GitHub cleanup)
+05_Cadence_Project/**/.cadence/
+05_Cadence_Project/**/foundary/
+05_Cadence_Project/**/proj/fv/
+05_Cadence_Project/**/proj/.rs_vlsi1.tstamp
+05_Cadence_Project/**/synthesis/db/
+05_Cadence_Project/**/synthesis/pdf/
+05_Cadence_Project/**/synthesis/ppt/
+05_Cadence_Project/**/*.tcl
+05_Cadence_Project/**/*.log*
+05_Cadence_Project/**/*.cmd*
+05_Cadence_Project/**/*.slk.gz
+05_Cadence_Project/**/*.tif.gz
+05_Cadence_Project/**/rc_model.bin
+05_Cadence_Project/**/streamOut.map
+05_Cadence_Project/**/pipe_cpu.antenna.lef
+
+# Excluded extra PDFs in 06_Documentation (keep problem, final report, SkyWater report)
+06_Documentation/RISCV_Pipeline_CPU_Documentation.pdf
+06_Documentation/pipe_cpu_research_paper.pdf
